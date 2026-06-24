@@ -25,16 +25,16 @@
 
 ## Установка
 
-Проект использует [`uv`](https://docs.astral.sh/uv/) для управления зависимостями. Для поддержания стайл кода используется Ruff
+Проект использует [`uv`](https://docs.astral.sh/uv/) для управления зависимостями.
 
 ```bash
-git clone <repository-url> biocad_test_gene
+git clone https://github.com/David0345/biocad_test_gene.git biocad_test_gene
 cd biocad_test_gene
 uv sync            # создаёт .venv и ставит biopython + pytest по uv.lock
 ```
 
 Требуется Python ≥ 3.12. Все запуски — через `uv run …` (использует виртуальное окружение проекта).
-
+ Для поддержания стайл кода используется Ruff
 ---
 
 ## Быстрый старт
